@@ -1,0 +1,33 @@
+.reflection{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.reflection h2{
+    font-size:2.3rem;
+    color:#2f4858;
+    margin-bottom:40px;
+}
+
+.reflection-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.reflection-card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.reflection-card:hover{
+    transform:translateY(-8px);
+}
+
+.reflection-card p{
+    color:#555;
+    font-size:17px;
+}

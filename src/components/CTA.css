@@ -1,0 +1,35 @@
+.cta{
+    width:85%;
+    margin:80px auto;
+    padding:70px 20px;
+    text-align:center;
+    border-radius:25px;
+    background:linear-gradient(135deg,#d8e9d5,#eadcf8);
+}
+
+.cta h2{
+    font-size:2.4rem;
+    color:#2f4858;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#555;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.cta button{
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#4b6b5d;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.cta button:hover{
+    transform:scale(1.05);
+}
